@@ -18,5 +18,5 @@ A command-line Python utility that recursively scans a directory and its subdire
 1. Clone the repository:
    ```bash
    git clone https://github.com/s2n-cnit/pkl-analyzer.git
-   cd pkt-analyzer
+   cd pkl-analyzer
     ```
